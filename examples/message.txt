@@ -1,0 +1,2 @@
+Day la tep mau cho giao dich Alice va Bob.
+Tep duoc ma hoa truoc khi Bob khoa ETH.

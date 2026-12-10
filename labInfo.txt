@@ -1,0 +1,21 @@
+Xây dựng hệ thống mua bán digital files
+
+Alice sở hữu một tệp tin số m và muốn bán cho Bob. Hai bên thống nhất mức giá và điều kiện kiểm tra tính hợp lệ của tệp tin V(m)=1 (hàm V sinh viên tự thiết kế).
+
+Ví dụ, Bob biết trước giá trị băm d và muốn mua tệp tin m thỏa mãn:
+
+V(m) = SHA256(m)=d.
+
+Yêu cầu: Xây dựng một hệ thống mua bán tệp tin số thanh toán bằng tiền số (bất kỳ chain nào, sinh viên được phép tùy chọn 1 chain nhất định), đảm bảo các tính chất sau:
+
+- Tính đúng đắn: Khi cả hai bên trung thực, Alice nhận được tiền và Bob nhận được tệp tin hợp lệ.
+- Tính bảo mật: Bob không thể lấy được nội dung tệp tin thông qua hệ thống mà không thanh toán.
+- Tính công bằng: Alice không thể nhận được tiền nếu tệp tin cung cấp cho Bob không thỏa mãn V(m)=1.
+- Khả năng hoàn trả: Bob có thể thu hồi khoản tiền nếu giao dịch không hoàn tất trong thời hạn quy định.
+- Khả năng chống gian lận: Hệ thống phải xem xét các trường hợp Alice hoặc Bob không tuân thủ giao thức.
+
+Yêu cầu nộp bài:
+
+Mã nguồn hệ thống, hướng dẫn chạy chương trình và các kịch bản kiểm thử cho trường hợp giao dịch thành công, gian lận và hết thời hạn.
+Báo cáo không quá 10 trang mô tả cách thiết kế, lý do thiết kế hệ thống, phân tích khả năng đáp ứng các yêu cầu đề bài của hệ thống.
+Sinh viên tự lựa chọn ngôn ngữ lập trình và nền tảng triển khai. Bài nộp theo nhóm.
